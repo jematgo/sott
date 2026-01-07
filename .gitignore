@@ -1,0 +1,10 @@
+# Backup and build artifacts
+backups/
+*.exe
+*.o
+*.obj
+*.zip
+
+# IDE/editor
+.vscode/
+*.swp
